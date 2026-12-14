@@ -48,7 +48,7 @@ Version|Date|Comments
 
 * Navigate to [https://make.powerapps.com](https://make.powerapps.com).
 
-* Open **Solutions** from the left-hand panel, select **Import solution**. Select **Brows** to choose downloaded Zip file, and select **Next**.
+* Open **Solutions** from the left-hand panel, select **Import solution**. Select **Browse** to choose downloaded Zip file, and select **Next**.
 ![1](assets/1.png)
 
 * Select **Next** on the **Details** screen.
@@ -123,7 +123,7 @@ To install the latest version:
 
 ![5](assets/5.png)
 
-* Select **Import data* and **Continue**
+* Select **Import data** and **Continue**
 ![6](assets/6.png)
 
 * Select **Office 365**, check **Display list of available organizations** and select **Login**
@@ -132,10 +132,10 @@ To install the latest version:
 * Select your target environment and select **Login**
 ![8](assets/8.png)
 
-* In the files **Zip File** select **PromptWagonSampleData.zip** downloaded earlier, and select **Import Data**.
+* In the field **Zip File** select **PromptWagonSampleData.zip** downloaded earlier, and select **Import Data**.
 ![9](assets/9.png)
 
-* Once the import process will be completed, select **Exit**.
+* Once the import process is completed, select **Exit**.
 ![10](assets/10.png)
 
 ## Features
